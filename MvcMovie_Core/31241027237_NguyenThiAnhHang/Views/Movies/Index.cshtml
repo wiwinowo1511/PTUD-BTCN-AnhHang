@@ -1,0 +1,47 @@
+@model IEnumerable<_31241027237_NguyenThiAnhHang.Models.Movie>
+
+@{
+    ViewData["Title"] = "Danh sách phim";
+}
+
+<h1 class="my-4">Danh sách phim</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-success mb-3">+ Thêm phim mới</a>
+</p>
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <!-- Hiển thị ảnh -->
+                <img src="@item.PicturePath" class="card-img-top" alt="@item.Title" style="height: 250px; object-fit: cover;">
+                
+                <div class="card-body">
+                    <h5 class="card-title text-primary">@item.Title</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Thể loại: @item.GenreObj.Name</h6>
+                    <p class="card-text text-truncate">@item.Summary</p>
+                    
+                    <ul class="list-group list-group-flush mb-3">
+                        <li class="list-group-item px-0">
+                            <strong>Giá:</strong> <span class="text-danger">@item.Price.ToString("N0") VNĐ</span>
+                        </li>
+                        <li class="list-group-item px-0">
+                            <strong>Xếp hạng:</strong> @item.Rated / 5 ⭐
+                        </li>
+                        <li class="list-group-item px-0">
+                            <strong>Ngày chiếu:</strong> @item.ReleaseDate.ToString("dd/MM/yyyy")
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card-footer bg-white d-flex justify-content-between">
+                    <a asp-action="Edit" asp-route-id="@item.ID" class="btn btn-sm btn-outline-primary">Sửa</a>
+                    <a asp-action="Details" asp-route-id="@item.ID" class="btn btn-sm btn-outline-info">Chi tiết</a>
+                    <a asp-action="Delete" asp-route-id="@item.ID" class="btn btn-sm btn-outline-danger">Xóa</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
