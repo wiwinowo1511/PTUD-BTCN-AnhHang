@@ -1,4 +1,4 @@
-# MvcMovie_Core – Website bán phim trực tuyến
+# Thực hành ASP-CORE
 
 **Môn học:** Phát triển ứng dụng TMĐT  
 **Sinh viên thực hiện:** Nguyễn Thị Ánh Hằng  
