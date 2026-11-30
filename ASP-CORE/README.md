@@ -75,7 +75,7 @@ Giao diện đã được xử lý responsive cơ bản để hiển thị tốt
 ## 4. Cấu trúc thư mục
 
 ```
-MvcMovie_Core/
+ASP-CORE/
 └── 31241027237_NguyenThiAnhHang/          # Project root (namespace: _31241027237_NguyenThiAnhHang)
     ├── Controllers/
     │   └── MoviesController.cs            # Các action: Index, Details, Create, Edit, Delete, AddToCart, RemoveFromCart, Checkout, CheckoutCompleted
@@ -254,4 +254,4 @@ dotnet ef migrations remove
 
 ---
 
-Tác giả: Nguyễn Thị Ánh Hằng – Mã số: 31241027237
+
