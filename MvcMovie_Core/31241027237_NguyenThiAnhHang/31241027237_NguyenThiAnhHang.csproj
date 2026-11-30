@@ -6,6 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <UserSecretsId>aspnet-_31241027237_NguyenThiAnhHang-b66c4d24-fc24-4c2a-a5c5-11a17fb0cca0</UserSecretsId>
     <RootNamespace>_31241027237_NguyenThiAnhHang</RootNamespace>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
   </PropertyGroup>
 
   <ItemGroup>

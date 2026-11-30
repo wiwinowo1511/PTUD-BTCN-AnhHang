@@ -1,6 +1,10 @@
-﻿@using Microsoft.AspNetCore.Identity
+﻿@using _31241027237_NguyenThiAnhHang.Models
+@using _31241027237_NguyenThiAnhHang.Extension
+@using Microsoft.AspNetCore.Identity
+
 @inject SignInManager<IdentityUser> SignInManager
 @inject UserManager<IdentityUser> UserManager
+
 
 <ul class="navbar-nav">
 @if (SignInManager.IsSignedIn(User))
@@ -24,3 +28,4 @@ else
     </li>
 }
 </ul>
+@await Html.PartialAsync("/Views/Movies/Summary.cshtml", Context.Session.Get<HoaDon>("HoaDon"))

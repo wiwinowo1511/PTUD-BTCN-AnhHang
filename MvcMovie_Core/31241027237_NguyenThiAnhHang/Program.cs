@@ -36,8 +36,7 @@ app.UseRouting();
 
 app.UseAuthorization();
 app.UseSession();
-app.MapStaticAssets();
-
+app.UseStaticFiles();
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Movies}/{action=Index}/{id?}")
@@ -47,3 +46,4 @@ app.MapRazorPages()
    .WithStaticAssets();
 
 app.Run();
+

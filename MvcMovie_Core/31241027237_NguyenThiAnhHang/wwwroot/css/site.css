@@ -29,3 +29,67 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+  .site-main {
+    padding: 1rem !important;
+    border-radius: 16px;
+  }
+
+  .page-container {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .site-brand {
+    font-size: 1.15rem;
+    gap: 0.4rem;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+    border-radius: 12px;
+  }
+
+  .site-nav-links .nav-link {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.95rem;
+  }
+
+  h1, h2 {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-img-top {
+    height: 200px !important;
+  }
+
+  .cart-actions .btn {
+    width: auto;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .site-main {
+    padding: 0.85rem !important;
+  }
+
+  .card-footer .btn {
+    width: 100%;
+    margin-bottom: 0.3rem;
+  }
+
+  .card-footer {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
