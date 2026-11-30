@@ -1,0 +1,50 @@
+# Build outputs
+bin/
+obj/
+publish/
+out/
+dist/
+build/
+
+# .NET
+*.user
+*.userosscache
+*.sln.docstates
+*.Cache
+[Oo]bj/
+[Bb]in/
+Debug/
+Release/
+x64/
+x86/
+[Aa]pp[Dd]ata/
+*.db
+*.ldf
+*.mdf
+
+# Visual Studio
+.vs/
+.idea/
+*.suo
+*.ntvs*analysis
+*.natproj
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / temp
+*.tmp
+*.log
+.vscode/*.code-workspace

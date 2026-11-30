@@ -221,10 +221,23 @@ Dự án gửi email xác nhận đơn hàng qua SMTP Gmail. Thông tin cấu h�
 
 ```json
 "Email": {
-  "Address": "noblemeat1511@gmail.com",
-  "AppPassword": "evbs abzn eykk ujcp"
+  "Address": "your-email@gmail.com",
+  "AppPassword": "your-app-password"
 }
 ```
+
+**⚠️ Bảo mật:** Không commit `appsettings.json` chứa mật khẩu thật lên GitHub. File này đã được thêm vào `.gitignore`.
+
+Cách cung cấp cấu hình thật (chọn một trong hai):
+- **User Secrets (khuyên dùng khi phát triển cục bộ):** tại thư mục chứa `.csproj`, chạy:
+  ```powershell
+  dotnet user-secrets init
+  dotnet user-secrets set "Email:Address" "your-email@gmail.com"
+  dotnet user-secrets set "Email:AppPassword" "your-app-password"
+  ```
+- **Biến môi trường:** thiết lập `Email__Address` và `Email__AppPassword` (hoặc `ConnectionStrings__DefaultConnection`) tại môi trường chạy / hệ thống quản lý secrets của nền tảng hosting.
+
+File mẫu `appsettings.example.json` có sẵn để tham khảo cấu trúc. File cấu hình thật (`appsettings.json`) chỉ tạo cục bộ hoặc đặt trực tiếp trên máy chủ chạy, không đưa lên repository.
 
 Để email gửi thành công, tài khoản Gmail cần bật **Xác thực hai yếu tố** và sử dụng **Mật khẩu ứng dụng (App Password)** thay vì mật khẩu thường. Nếu bạn không muốn gửi email, có thể bỏ qua hoặc cấu hình lại trong `MoviesController` (`EmailServiceNew.SendMailGoogleSmtp`).
 
