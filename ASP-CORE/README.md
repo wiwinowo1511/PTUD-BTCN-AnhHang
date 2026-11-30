@@ -3,7 +3,7 @@
 **Môn học:** Phát triển ứng dụng TMĐT  
 **Sinh viên thực hiện:** Nguyễn Thị Ánh Hằng  
 **MSSV:** 31241027237  
-**LinkSomee:** [uehptud31241027237.somee.com](http://uehptud31241027237.somee.com)
+**Link Somee:** [uehptud31241027237.somee.com](http://uehptud31241027237.somee.com)
 
 ## Môi trường thực hiện
 
